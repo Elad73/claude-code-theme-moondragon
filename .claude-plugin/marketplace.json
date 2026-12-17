@@ -1,0 +1,16 @@
+{
+  "name": "moondragon",
+  "owner": {
+    "name": "Elad73"
+  },
+  "metadata": {
+    "description": "MoonDragon, an animated dragon-sanctuary theme and live dashboard for the Claude Code desktop app."
+  },
+  "plugins": [
+    {
+      "name": "moondragon",
+      "source": "./",
+      "description": "Animated dragon-sanctuary theme and live coding dashboard for the Claude Code desktop app."
+    }
+  ]
+}

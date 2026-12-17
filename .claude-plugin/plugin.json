@@ -1,0 +1,11 @@
+{
+  "name": "moondragon",
+  "version": "0.1.0",
+  "description": "MoonDragon: an animated dragon-sanctuary theme and a live coding dashboard (context, usage limits, sessions, Git, tasks) for the Claude Code desktop app.",
+  "author": { "name": "Elad73", "url": "https://github.com/Elad73" },
+  "homepage": "https://github.com/Elad73/claude-code-theme-moondragon",
+  "repository": "https://github.com/Elad73/claude-code-theme-moondragon",
+  "license": "MIT",
+  "keywords": ["claude-code", "theme", "dragon", "dashboard", "animated", "dark-theme", "purple"],
+  "types": "./types/index.d.ts"
+}
